@@ -1,3 +1,1 @@
-public static **Get**(Node currentNode, string path)
-
-public static **Get**<Type>(Node currentNode, string path)
+[class UlNode](https://github.com/N0zzy/GodotPeachpieProject/wiki/Library-%E2%80%90-class-UlNode)
