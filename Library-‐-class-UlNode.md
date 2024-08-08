@@ -1,3 +1,3 @@
-### (m) **Get**
+#### public static function _**Get**_
 
-### (m) **Get**&lt;Type&gt;
+#### public static function _**Get**_&lt;Type&gt;
