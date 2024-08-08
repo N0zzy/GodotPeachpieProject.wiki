@@ -1,7 +1,25 @@
-public <span style="color:orange">static</span> function <span style="color:white">Get</span>
+### class UlNode
 
-public static function _**Get**_&lt;Type&gt;
+```php
+public static function Get (Node $currentNode, string $path)
+```
 
-<span style="color:red">
-Text content
-</span>
+```
+@param Node currentNode - 
+
+@param string path - 
+
+@return Node
+```
+
+***
+```php
+public static function Get <Type> (Node $currentNode, string $path)
+```
+```
+@param Node currentNode - 
+
+@param string path - 
+
+@return Node
+```
