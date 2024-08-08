@@ -1,5 +1,3 @@
-### class UlNode
-
 ```php
 public static function Get (Node $currentNode, string $path)
 ```
