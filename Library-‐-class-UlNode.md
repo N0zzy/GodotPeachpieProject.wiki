@@ -3,9 +3,9 @@ public static function Get (Node $currentNode, string $path)
 ```
 
 ```
-@param Node currentNode - 
+@param Node $currentNode - 
 
-@param string path - 
+@param string $path - 
 
 @return Node
 ```
@@ -15,9 +15,9 @@ public static function Get (Node $currentNode, string $path)
 public static function Get <Type> (Node $currentNode, string $path)
 ```
 ```
-@param Node currentNode - 
+@param Node $currentNode - 
 
-@param string path - 
+@param string $path - 
 
 @return Node
 ```
